@@ -247,7 +247,7 @@
       g.fillText(`PHOTO ${String(index).padStart(2, "0")}`, 240, 174);
       g.fillStyle = "rgba(195, 232, 255, 0.85)";
       g.font = '400 17px "PingFang SC", sans-serif';
-      g.fillText(`tree/${index}.jpeg`, 240, 214);
+      g.fillText(`ailinaiweimj/${index}.jpeg`, 240, 214);
       return c.toDataURL("image/png");
     }
 
@@ -256,16 +256,16 @@
       const n = idx + 1;
       const fallbackSrc = makePlaceholderPhoto(n);
       const candidates = [
-        `./tree/${n}.jpeg`,
-        `./tree/${n}.jpg`,
-        `./tree/${n}.png`,
-        `./tree/${n}.webp`,
-        `./tree/png ${n}.jpeg`,
-        `./tree/png${n}.jpeg`,
-        `./tree/png ${n}.jpg`,
-        `./tree/png${n}.jpg`,
-        `./tree/png ${n}.png`,
-        `./tree/png${n}.png`
+        `./ailinaiweimj/${n}.jpeg`,
+        `./ailinaiweimj/${n}.jpg`,
+        `./ailinaiweimj/${n}.png`,
+        `./ailinaiweimj/${n}.webp`,
+        `./ailinaiweimj/png ${n}.jpeg`,
+        `./ailinaiweimj/png${n}.jpeg`,
+        `./ailinaiweimj/png ${n}.jpg`,
+        `./ailinaiweimj/png${n}.jpg`,
+        `./ailinaiweimj/png ${n}.png`,
+        `./ailinaiweimj/png${n}.png`
       ].map((p) => encodeURI(p));
 
       const img = new Image();
@@ -319,7 +319,7 @@
         return;
       }
       if (loadedRealPhotos === 0) {
-        photoStatus.textContent = "未读到 tree/ 里的 1~10 照片（当前为占位图）";
+        photoStatus.textContent = "未读到 ailinaiweimj/ 里的 1~10 照片（当前为占位图）";
         photoStatus.classList.add("visible");
       } else if (loadedRealPhotos < photoNodes.length) {
         photoStatus.textContent = `已加载 ${loadedRealPhotos}/10 张`;
